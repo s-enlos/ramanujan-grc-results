@@ -1,0 +1,30 @@
+rank 3, Q=256, K=43, v = mean K^2 = 1.989
+  initial segment [1,N]              |S|=1082  lam_max=   2945.5  MP edge=   3095.8  ratio= 0.95 | off-diag: mean^2=0.996 mean^4=3.12 max=5.70 (Gauss max ~5.15) | flat b: mean=+0.01 max|b|=4.98
+  (Q^3, Q^3+N]                       |S|=1071  lam_max=   3003.5  MP edge=   3069.6  ratio= 0.98 | off-diag: mean^2=1.000 mean^4=3.13 max=4.97 (Gauss max ~5.15) | flat b: mean=-0.01 max|b|=3.72
+  random m < 10^12                   |S|=1070  lam_max=   2942.4  MP edge=   3067.2  ratio= 0.96 | off-diag: mean^2=1.005 mean^4=3.18 max=4.95 (Gauss max ~5.15) | flat b: mean=-0.01 max|b|=3.54
+  primes above Q^3                   |S|=1200  lam_max=   3284.1  MP edge=   3376.1  ratio= 0.97 | off-diag: mean^2=1.004 mean^4=3.19 max=6.06 (Gauss max ~5.19) | flat b: mean=-0.01 max|b|=3.31
+  squares t^2, t<=N                  |S|=1082  lam_max=   3111.2  MP edge=   3095.8  ratio= 1.00 | off-diag: mean^2=1.044 mean^4=3.45 max=5.71 (Gauss max ~5.15) | flat b: mean=+0.25 max|b|=4.06
+  3-th powers t^n                    |S|=1082  lam_max=   3081.0  MP edge=   3095.8  ratio= 1.00 | off-diag: mean^2=0.981 mean^4=3.02 max=5.31 (Gauss max ~5.15) | flat b: mean=-0.04 max|b|=3.58
+  most divisors, n<=2*10^5           |S|=1200  lam_max=   4026.4  MP edge=   3376.1  ratio= 1.19 | off-diag: mean^2=1.022 mean^4=3.33 max=6.41 (Gauss max ~5.19) | flat b: mean=+0.04 max|b|=4.90
+  multiples of 5040                  |S|=1082  lam_max=   3001.4  MP edge=   3095.8  ratio= 0.97 | off-diag: mean^2=1.002 mean^4=3.15 max=5.31 (Gauss max ~5.15) | flat b: mean=-0.01 max|b|=5.28
+  geometric 2^i 3^j                  |S|=1200  lam_max=   3256.3  MP edge=   3376.1  ratio= 0.96 | off-diag: mean^2=0.992 mean^4=3.10 max=5.18 (Gauss max ~5.19) | flat b: mean=+0.06 max|b|=3.78
+rank 5, Q=256, K=43, v = mean K^2 = 1.989
+  initial segment [1,N]              |S|=1082  lam_max=   2974.3  MP edge=   3095.8  ratio= 0.96 | off-diag: mean^2=1.004 mean^4=3.17 max=5.13 (Gauss max ~5.15) | flat b: mean=-0.00 max|b|=3.31
+  (Q^3, Q^3+N]                       |S|=1071  lam_max=   2975.9  MP edge=   3069.6  ratio= 0.97 | off-diag: mean^2=1.004 mean^4=3.16 max=5.05 (Gauss max ~5.15) | flat b: mean=+0.01 max|b|=3.29
+  random m < 10^12                   |S|=1070  lam_max=   3009.4  MP edge=   3067.2  ratio= 0.98 | off-diag: mean^2=1.013 mean^4=3.21 max=5.30 (Gauss max ~5.15) | flat b: mean=+0.00 max|b|=3.42
+  primes above Q^3                   |S|=1200  lam_max=   3278.9  MP edge=   3376.1  ratio= 0.97 | off-diag: mean^2=1.000 mean^4=3.12 max=5.64 (Gauss max ~5.19) | flat b: mean=-0.02 max|b|=3.68
+  squares t^2, t<=N                  |S|=1082  lam_max=   3034.2  MP edge=   3095.8  ratio= 0.98 | off-diag: mean^2=0.992 mean^4=3.06 max=4.99 (Gauss max ~5.15) | flat b: mean=+0.24 max|b|=3.29
+  5-th powers t^n                    |S|=1082  lam_max=   3086.7  MP edge=   3095.8  ratio= 1.00 | off-diag: mean^2=1.020 mean^4=3.23 max=4.87 (Gauss max ~5.15) | flat b: mean=-0.03 max|b|=4.68
+  most divisors, n<=2*10^5           |S|=1200  lam_max=   3349.6  MP edge=   3376.1  ratio= 0.99 | off-diag: mean^2=0.994 mean^4=3.09 max=5.46 (Gauss max ~5.19) | flat b: mean=+0.02 max|b|=3.84
+  multiples of 5040                  |S|=1082  lam_max=   3122.2  MP edge=   3095.8  ratio= 1.01 | off-diag: mean^2=1.007 mean^4=3.16 max=6.13 (Gauss max ~5.15) | flat b: mean=-0.03 max|b|=4.52
+  geometric 2^i 3^j                  |S|=1200  lam_max=   3451.1  MP edge=   3376.1  ratio= 1.02 | off-diag: mean^2=1.037 mean^4=3.35 max=5.47 (Gauss max ~5.19) | flat b: mean=+0.01 max|b|=3.52
+rank 7, Q=256, K=43, v = mean K^2 = 1.989
+  initial segment [1,N]              |S|=1082  lam_max=   2988.7  MP edge=   3095.8  ratio= 0.97 | off-diag: mean^2=1.008 mean^4=3.18 max=5.28 (Gauss max ~5.15) | flat b: mean=-0.01 max|b|=3.47
+  (Q^3, Q^3+N]                       |S|=1071  lam_max=   2946.2  MP edge=   3069.6  ratio= 0.96 | off-diag: mean^2=1.020 mean^4=3.24 max=4.99 (Gauss max ~5.15) | flat b: mean=-0.00 max|b|=3.79
+  random m < 10^12                   |S|=1070  lam_max=   3015.1  MP edge=   3067.2  ratio= 0.98 | off-diag: mean^2=1.005 mean^4=3.13 max=4.99 (Gauss max ~5.15) | flat b: mean=+0.00 max|b|=2.84
+  primes above Q^3                   |S|=1200  lam_max=   3304.9  MP edge=   3376.1  ratio= 0.98 | off-diag: mean^2=1.020 mean^4=3.27 max=6.16 (Gauss max ~5.19) | flat b: mean=-0.03 max|b|=3.79
+  squares t^2, t<=N                  |S|=1082  lam_max=   2998.2  MP edge=   3095.8  ratio= 0.97 | off-diag: mean^2=1.003 mean^4=3.14 max=5.49 (Gauss max ~5.15) | flat b: mean=+0.23 max|b|=3.62
+  7-th powers t^n                    |S|=1082  lam_max=   3008.4  MP edge=   3095.8  ratio= 0.97 | off-diag: mean^2=0.976 mean^4=2.98 max=5.60 (Gauss max ~5.15) | flat b: mean=+0.16 max|b|=3.35
+  most divisors, n<=2*10^5           |S|=1200  lam_max=   3286.8  MP edge=   3376.1  ratio= 0.97 | off-diag: mean^2=1.005 mean^4=3.16 max=5.36 (Gauss max ~5.19) | flat b: mean=-0.02 max|b|=2.93
+  multiples of 5040                  |S|=1082  lam_max=   2985.1  MP edge=   3095.8  ratio= 0.96 | off-diag: mean^2=1.003 mean^4=3.14 max=5.25 (Gauss max ~5.15) | flat b: mean=+0.00 max|b|=3.69
+  geometric 2^i 3^j                  |S|=1200  lam_max=   3483.8  MP edge=   3376.1  ratio= 1.03 | off-diag: mean^2=1.024 mean^4=3.28 max=5.58 (Gauss max ~5.19) | flat b: mean=+0.05 max|b|=3.18

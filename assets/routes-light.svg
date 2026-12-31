@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="760" height="250" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker></defs>
+<text x="20" y="32" font-size="17" font-weight="600" fill="#191919">Two routes to beating 7/64</text>
+<rect x="20" y="60" width="165" height="56" rx="8" fill="#f6f8fa" stroke="#257de0" stroke-width="2"/>
+<text x="102.5" y="84" font-size="14" fill="#191919" text-anchor="middle">Density bound</text>
+<text x="102.5" y="103" font-size="12" fill="#257de0" text-anchor="middle">proved*</text>
+<rect x="205" y="60" width="165" height="56" rx="8" fill="#f6f8fa" stroke="#666666" stroke-width="2"/>
+<text x="287.5" y="84" font-size="14" fill="#191919" text-anchor="middle">Saving below σ₀ = 3/56</text>
+<text x="287.5" y="103" font-size="12" fill="#666666" text-anchor="middle">needed</text>
+<rect x="390" y="60" width="165" height="56" rx="8" fill="#f6f8fa" stroke="#f47230" stroke-width="2"/>
+<text x="472.5" y="84" font-size="14" fill="#191919" text-anchor="middle">Transfer theorem</text>
+<text x="472.5" y="103" font-size="12" fill="#f47230" text-anchor="middle">conditional</text>
+<rect x="20" y="160" width="165" height="56" rx="8" fill="#f6f8fa" stroke="#257de0" stroke-width="2"/>
+<text x="102.5" y="184" font-size="14" fill="#191919" text-anchor="middle">Reduction</text>
+<text x="102.5" y="203" font-size="12" fill="#257de0" text-anchor="middle">proved</text>
+<rect x="205" y="160" width="165" height="56" rx="8" fill="#f6f8fa" stroke="#257de0" stroke-width="2"/>
+<text x="287.5" y="184" font-size="14" fill="#191919" text-anchor="middle">Explicit core</text>
+<text x="287.5" y="203" font-size="12" fill="#257de0" text-anchor="middle">proved</text>
+<rect x="390" y="160" width="165" height="56" rx="8" fill="#f6f8fa" stroke="#666666" stroke-width="2"/>
+<text x="472.5" y="184" font-size="14" fill="#191919" text-anchor="middle">Saving on the core</text>
+<text x="472.5" y="203" font-size="12" fill="#666666" text-anchor="middle">open</text>
+<line x1="185" y1="88.0" x2="203" y2="88.0" stroke="#666666" stroke-width="2" marker-end="url(#a)"/>
+<line x1="370" y1="88.0" x2="388" y2="88.0" stroke="#666666" stroke-width="2" marker-end="url(#a)"/>
+<line x1="185" y1="188.0" x2="203" y2="188.0" stroke="#666666" stroke-width="2" marker-end="url(#a)"/>
+<line x1="370" y1="188.0" x2="388" y2="188.0" stroke="#666666" stroke-width="2" marker-end="url(#a)"/>
+<path d="M555,88.0 C575,88.0 575,138.0 598,138.0" fill="none" stroke="#666666" stroke-width="2" marker-end="url(#a)"/>
+<path d="M555,188.0 C575,188.0 575,138.0 598,138.0" fill="none" stroke="#666666" stroke-width="2" marker-end="url(#a)"/>
+<rect x="600" y="108" width="140" height="60" rx="30" fill="#f6f8fa" stroke="#191919" stroke-width="2"/>
+<text x="670.0" y="144" font-size="15" font-weight="600" fill="#191919" text-anchor="middle">θ_p &lt; 7/64</text>
+<text x="20" y="240" font-size="12" fill="#666666">* conditional on one input from the literature. Either route, if completed, would improve 7/64.</text>
+</svg>

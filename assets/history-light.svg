@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="760" height="360" fill="#ffffff"/>
+<text x="24" y="30" font-size="17" font-weight="600" fill="#191919">Bounds toward Ramanujan for Maass forms, over time</text>
+<text x="24" y="50" font-size="13" fill="#666666">Best proved upper bound for θ_p. The goal is 0. Nothing has beaten 7/64 since 2003.</text>
+<line x1="60" y1="310.0" x2="610" y2="310.0" stroke="#e6e6e6"/>
+<text x="52" y="314.0" font-size="12" fill="#666666" text-anchor="end">0.00</text>
+<line x1="60" y1="267.1" x2="610" y2="267.1" stroke="#e6e6e6"/>
+<text x="52" y="271.1" font-size="12" fill="#666666" text-anchor="end">0.05</text>
+<line x1="60" y1="224.3" x2="610" y2="224.3" stroke="#e6e6e6"/>
+<text x="52" y="228.3" font-size="12" fill="#666666" text-anchor="end">0.10</text>
+<line x1="60" y1="181.4" x2="610" y2="181.4" stroke="#e6e6e6"/>
+<text x="52" y="185.4" font-size="12" fill="#666666" text-anchor="end">0.15</text>
+<line x1="60" y1="138.6" x2="610" y2="138.6" stroke="#e6e6e6"/>
+<text x="52" y="142.6" font-size="12" fill="#666666" text-anchor="end">0.20</text>
+<line x1="60" y1="95.7" x2="610" y2="95.7" stroke="#e6e6e6"/>
+<text x="52" y="99.7" font-size="12" fill="#666666" text-anchor="end">0.25</text>
+<text x="60.0" y="330" font-size="12" fill="#666666" text-anchor="middle">1960</text>
+<text x="138.6" y="330" font-size="12" fill="#666666" text-anchor="middle">1970</text>
+<text x="217.1" y="330" font-size="12" fill="#666666" text-anchor="middle">1980</text>
+<text x="295.7" y="330" font-size="12" fill="#666666" text-anchor="middle">1990</text>
+<text x="374.3" y="330" font-size="12" fill="#666666" text-anchor="middle">2000</text>
+<text x="452.9" y="330" font-size="12" fill="#666666" text-anchor="middle">2010</text>
+<text x="531.4" y="330" font-size="12" fill="#666666" text-anchor="middle">2020</text>
+<text x="610.0" y="330" font-size="12" fill="#666666" text-anchor="middle">2030</text>
+<path d="M99.3,95.7 H311.4 V156.9 H390.0 V214.8 H397.9 V216.2 H578.6" fill="none" stroke="#257de0" stroke-width="2.5"/>
+<circle cx="99.3" cy="95.7" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="107.3" y="85.7" font-size="12" fill="#191919" text-anchor="start">1/4 Selberg (1965)</text>
+<circle cx="311.4" cy="156.9" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="319.4" y="146.9" font-size="12" fill="#191919" text-anchor="start">5/28 Bump–Duke–Hoffstein–Iwaniec (1992)</text>
+<circle cx="390.0" cy="214.8" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="382.0" y="204.8" font-size="12" fill="#191919" text-anchor="end">1/9 Kim–Shahidi (2002)</text>
+<circle cx="397.9" cy="216.2" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="405.9" y="238.2" font-size="12" fill="#191919" text-anchor="start">7/64 Kim–Sarnak (2003)</text>
+<line x1="578.6" y1="216.2" x2="578.6" y2="219.4" stroke="#f47230" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="578.6" cy="219.4" r="5" fill="#ffffff" stroke="#f47230" stroke-width="2"/>
+<text x="588.6" y="201.4" font-size="12" fill="#191919">This project:</text>
+<text x="588.6" y="216.4" font-size="12" fill="#191919">13/123, conditional</text>
+<line x1="60" y1="310.0" x2="610" y2="310.0" stroke="#666666"/>
+<text x="618" y="314.0" font-size="12" fill="#191919">0: Ramanujan</text>
+</svg>

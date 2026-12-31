@@ -1,0 +1,60 @@
+rank 3 Q=64 K=13  a<=A=4096:  mean B = -0.0019, mean B^2 = 0.9948, mean B^4 = 3.258 (Gaussian 3), max|B| = 5.13, sqrt(2 log A) = 4.08
+largest |B(a)|: [(144, 5.13), (288, 3.72), (1978, 3.7), (1260, 3.57), (240, 3.56), (2302, 3.46), (2768, 3.4), (153, 3.31), (96, 3.29), (356, 3.27), (2116, 3.25), (3348, 3.11)]
+  a <= 30                n=30    mean B = -0.146 (sd of mean 0.183), mean B^2 = 1.161
+  a <= Q/4               n=16    mean B = +0.019 (sd of mean 0.250), mean B^2 = 1.348
+  squares                n=64    mean B = +0.298 (sd of mean 0.125), mean B^2 = 1.247
+  cubes                  n=16    mean B = -0.011 (sd of mean 0.250), mean B^2 = 1.143
+  (cubes again)          n=16    mean B = -0.011 (sd of mean 0.250), mean B^2 = 1.143
+  2*squares              n=45    mean B = +0.072 (sd of mean 0.149), mean B^2 = 1.234
+  primes                 n=564   mean B = -0.022 (sd of mean 0.042), mean B^2 = 0.892
+  mean of B(a)B(2a), a<=2048: +0.0224  (sd 0.0221)
+  mean of B(a)B(3a), a<=1365: +0.0240  (sd 0.0271)
+  mean of B(a)B(4a), a<=1024: +0.0411  (sd 0.0312)
+  mean of B(a)B(8a), a<=512: +0.0102  (sd 0.0442)
+  mean of B(a)B(27a), a<=151: -0.1237  (sd 0.0814)
+  mean of B(a)B(a+1): +0.0095 (sd 0.0156)
+rank 3 Q=256 K=43  a<=A=20000:  mean B = -0.0002, mean B^2 = 1.0168, mean B^4 = 3.635 (Gaussian 3), max|B| = 6.89, sqrt(2 log A) = 4.45
+largest |B(a)|: [(4320, 6.89), (2880, 6.15), (8640, 5.87), (1440, 5.6), (2160, 5.37), (5040, 5.28), (720, 4.98), (10080, 4.9), (5352, 4.28), (2835, -4.27), (5005, 4.25), (6048, 4.14)]
+  a <= 30                n=30    mean B = +0.039 (sd of mean 0.183), mean B^2 = 0.768
+  a <= Q/4               n=64    mean B = +0.005 (sd of mean 0.125), mean B^2 = 0.855
+  squares                n=141   mean B = +0.323 (sd of mean 0.084), mean B^2 = 1.436
+  cubes                  n=27    mean B = -0.086 (sd of mean 0.192), mean B^2 = 0.975
+  (cubes again)          n=27    mean B = -0.086 (sd of mean 0.192), mean B^2 = 0.975
+  2*squares              n=100   mean B = -0.017 (sd of mean 0.100), mean B^2 = 0.993
+  primes                 n=2262  mean B = +0.037 (sd of mean 0.021), mean B^2 = 0.990
+  mean of B(a)B(2a), a<=10000: +0.0322  (sd 0.0100)
+  mean of B(a)B(3a), a<=6666: +0.0791  (sd 0.0122)
+  mean of B(a)B(4a), a<=5000: +0.0247  (sd 0.0141)
+  mean of B(a)B(8a), a<=2500: -0.0550  (sd 0.0200)
+  mean of B(a)B(27a), a<=740: -0.0353  (sd 0.0368)
+  mean of B(a)B(a+1): +0.0030 (sd 0.0071)
+rank 3 Q=1024 K=137  a<=A=100000:  mean B = 0.0001, mean B^2 = 1.0010, mean B^4 = 3.547 (Gaussian 3), max|B| = 12.50, sqrt(2 log A) = 4.80
+largest |B(a)|: [(60480, 12.5), (90720, 8.14), (40320, 7.44), (20160, 7.41), (30240, 7.19), (86400, 7.02), (50400, 6.78), (51840, 6.68), (95040, 5.7), (80640, 5.56), (17280, 5.55), (77760, 5.53)]
+  a <= 30                n=30    mean B = -0.058 (sd of mean 0.183), mean B^2 = 0.709
+  a <= Q/4               n=256   mean B = -0.030 (sd of mean 0.062), mean B^2 = 1.029
+  squares                n=316   mean B = +0.184 (sd of mean 0.056), mean B^2 = 1.366
+  cubes                  n=46    mean B = -0.113 (sd of mean 0.147), mean B^2 = 0.979
+  (cubes again)          n=39    mean B = -0.011 (sd of mean 0.160), mean B^2 = 0.953
+  2*squares              n=223   mean B = -0.060 (sd of mean 0.067), mean B^2 = 1.187
+  primes                 n=9592  mean B = +0.008 (sd of mean 0.010), mean B^2 = 0.995
+  mean of B(a)B(2a), a<=50000: +0.0103  (sd 0.0045)
+  mean of B(a)B(3a), a<=33333: +0.0097  (sd 0.0055)
+  mean of B(a)B(4a), a<=25000: -0.0060  (sd 0.0063)
+  mean of B(a)B(8a), a<=12500: -0.0300  (sd 0.0089)
+  mean of B(a)B(27a), a<=3703: -0.0176  (sd 0.0164)
+  mean of B(a)B(a+1): +0.0031 (sd 0.0032)
+rank 5 Q=256 K=43  a<=A=20000:  mean B = -0.0003, mean B^2 = 1.0015, mean B^4 = 3.077 (Gaussian 3), max|B| = 4.07, sqrt(2 log A) = 4.45
+largest |B(a)|: [(13265, 4.07), (11756, -3.97), (1732, -3.92), (1422, 3.9), (14533, -3.87), (19467, 3.8), (2885, -3.79), (14543, 3.77), (3645, -3.69), (3611, 3.64), (14718, 3.61), (7960, 3.57)]
+  a <= 30                n=30    mean B = -0.013 (sd of mean 0.183), mean B^2 = 0.893
+  a <= Q/4               n=64    mean B = +0.026 (sd of mean 0.125), mean B^2 = 0.843
+  squares                n=141   mean B = +0.231 (sd of mean 0.084), mean B^2 = 1.096
+  cubes                  n=27    mean B = +0.017 (sd of mean 0.192), mean B^2 = 0.650
+  n-th powers            n=7     mean B = -0.201 (sd of mean 0.378), mean B^2 = 1.182
+  2*squares              n=100   mean B = +0.051 (sd of mean 0.100), mean B^2 = 0.947
+  primes                 n=2262  mean B = +0.005 (sd of mean 0.021), mean B^2 = 0.984
+  mean of B(a)B(2a), a<=10000: -0.0142  (sd 0.0100)
+  mean of B(a)B(3a), a<=6666: -0.0013  (sd 0.0122)
+  mean of B(a)B(4a), a<=5000: -0.0094  (sd 0.0141)
+  mean of B(a)B(8a), a<=2500: -0.0277  (sd 0.0200)
+  mean of B(a)B(27a), a<=740: +0.0633  (sd 0.0368)
+  mean of B(a)B(a+1): +0.0028 (sd 0.0071)
